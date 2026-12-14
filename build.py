@@ -10,8 +10,8 @@ from pathlib import Path
 import markdown
 
 # ---- Settings: edit these ----------------------------------------------
-SITE_TITLE = "A Book of Pages"
-TAGLINE = "Essays and reflections"
+SITE_TITLE = "The Thoughts of Freddy"
+TAGLINE = "Window to my mind"
 # Fill this in once the site is live, to switch on the RSS feed, e.g.
 # "https://yourname.github.io/book-blog". Leave empty to skip the feed.
 SITE_URL = ""
