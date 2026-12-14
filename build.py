@@ -14,7 +14,7 @@ SITE_TITLE = "The Thoughts of Freddy"
 TAGLINE = "Window to my mind"
 # Fill this in once the site is live, to switch on the RSS feed, e.g.
 # "https://yourname.github.io/book-blog". Leave empty to skip the feed.
-SITE_URL = ""
+SITE_URL = "https://a0070d.github.io/My-Folio"
 # -------------------------------------------------------------------------
 
 ROOT = Path(__file__).parent
