@@ -72,3 +72,13 @@ article pre { overflow-x: auto; padding: 0.8rem 1rem; border: 1px solid var(--ru
   .page { box-shadow: none; padding: 0; }
   .foot nav, .back { display: none; }
 }
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --desk: #161412;
+    --paper: #1f1b18;
+    --ink: #e4dccb;
+    --muted: #9b9082;
+    --rule: #38322b;
+  }
+}
